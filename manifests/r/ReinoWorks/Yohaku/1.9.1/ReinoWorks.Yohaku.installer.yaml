@@ -1,0 +1,22 @@
+# Created with YamlCreate.ps1 v2.4.6 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: ReinoWorks.Yohaku
+PackageVersion: 1.9.1
+MinimumOSVersion: 10.0.19041.0
+ReleaseDate: 2026-12-30
+Installers:
+- Architecture: x64
+  InstallerType: inno
+  InstallerUrl: https://github.com/Ren9618/Yohaku/releases/download/v1.9.1/Yohaku-Setup.exe
+  InstallerSha256: 44CDF35D79D3B5B883772C9B92686FA21D4276BED694C4B30C88062B04051DEE
+- Architecture: x64
+  InstallerType: zip
+  InstallerUrl: https://github.com/Ren9618/Yohaku/releases/download/v1.9.1/Yohaku-Portable.zip
+  InstallerSha256: C34B0DF21FA8D0D8AE7AB8F33058B716B3F8240F5A71B42348FEA2652AB48CF2
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: Yohaku.exe
+    PortableCommandAlias: yohaku
+ManifestType: installer
+ManifestVersion: 1.28.0
